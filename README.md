@@ -1,0 +1,1 @@
+This code can be used to quickly implement a simple game-state system, in which you can switch between mutliple game states using a state manager. It can be useful for game jams and simple 2D projects.
